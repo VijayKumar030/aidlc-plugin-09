@@ -2,7 +2,7 @@
   "name": "aidlc-plugin",
   "displayName": "AI-DLC Workflow",
   "version": "2.11.5",
-  "description": "AI-DLC (AI-Driven Development Life Cycle) workflow for Devin: one conductor skill routes each request to an unchanged AI-DLC agent and runs it through the shared AI-DLC stages, protocols and gates. Ships the full AI-DLC 2.11.5 core (33 stages, 14 agents, hooks, sensors, knowledge, tools), lifecycle hooks via hooks.json, MCP integrations via .mcp.json, and per-agent slash commands.",
+  "description": "AI-DLC (AI-Driven Development Life Cycle) workflow for Devin: one conductor skill routes each request to an unchanged AI-DLC agent and runs it through the shared AI-DLC stages, protocols and gates. Ships the full AI-DLC 2.11.5 core at the plugin root (33 stages, 14 agents, hooks, sensors, knowledge, tools), lifecycle hooks via hooks.json, MCP integrations via .mcp.json, and per-agent slash commands.",
   "shortDescription": "Stage-based AI-DLC workflow with agent routing",
   "author": {
     "name": "VijayKumar030"

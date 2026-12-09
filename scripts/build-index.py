@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate aidlc-core/stages/INDEX.md from the stage frontmatter.
+"""Generate stages/INDEX.md from the stage frontmatter.
 
 The index is derived data: stage files stay the source of truth.
 """
@@ -9,7 +9,7 @@ from pathlib import Path
 PHASES = ["initialization", "ideation", "inception", "construction", "operation"]
 
 root = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
-stages_dir = root / "aidlc-core" / "aidlc-common" / "stages"
+stages_dir = root / "aidlc-common" / "stages"
 
 
 def frontmatter(path):

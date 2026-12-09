@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Re-sync AI-DLC assets from an aidlc-workflows checkout into this plugin.
 # Usage: scripts/sync-aidlc.sh [path-to-aidlc-workflows]
-# Copies core/ verbatim into aidlc-core/, refreshes the agents/ and skills/
-# registration copies, and regenerates aidlc-core/aidlc-common/stages/INDEX.md.
+# Copies core/ contents to the plugin root (the upstream harness layout),
+# refreshes the skills/ registration copies, and regenerates
+# aidlc-common/stages/INDEX.md.
 set -euo pipefail
 
 SRC="${1:-${AIDLC_SRC:-../aidlc-workflows}}"
@@ -10,23 +11,24 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 CORE="$SRC/core"
 [ -d "$CORE/agents" ] || { echo "error: $CORE/agents not found" >&2; exit 1; }
 
-DST="$ROOT/aidlc-core"
-rm -rf "$ROOT/agents" "$DST"
-mkdir -p "$ROOT/agents" "$DST"
-
-# Verbatim copy of upstream core/ (source of truth).
-cp -R "$CORE"/. "$DST/"
-cp "$SRC/LICENSE" "$DST/LICENSE"
-
-# Devin registration layer: agents and upstream skills copied unchanged.
-cp "$CORE"/agents/*.md "$ROOT/agents/"
-for d in "$CORE"/skills/*/; do
-  cp -R "$d" "$ROOT/skills/"
+# Upstream core dirs that live at the plugin root.
+for d in agents aidlc-common hooks knowledge memory scopes sensors templates tools; do
+  rm -rf "$ROOT/$d"
+  cp -R "$CORE/$d" "$ROOT/$d"
 done
+# skills/ merges: upstream skills are refreshed in place; plugin-authored
+# skills (aidlc, aidlc-plugin, per-agent wrappers) are left untouched.
+for d in "$CORE"/skills/*/; do
+  name="$(basename "$d")"
+  rm -rf "$ROOT/skills/$name"
+  cp -R "$d" "$ROOT/skills/$name"
+done
+cp "$CORE"/markdown.d.ts "$ROOT/markdown.d.ts" 2>/dev/null || true
+cp "$SRC/LICENSE" "$ROOT/LICENSE"
 
 # Plugin-added files that are not part of upstream core.
-mkdir -p "$DST/gates"
-cp "$ROOT/scripts/gates-README.md" "$DST/gates/README.md"
+mkdir -p "$ROOT/gates"
+cp "$ROOT/scripts/gates-README.md" "$ROOT/gates/README.md"
 
 python3 "$ROOT/scripts/build-index.py" "$ROOT"
 
@@ -36,5 +38,5 @@ python3 "$ROOT/scripts/build-index.py" "$ROOT"
     echo "tag: $(git -C "$SRC" describe --tags --exact-match)"
   fi
   echo "commit: $(git -C "$SRC" rev-parse HEAD 2>/dev/null || echo unknown)"
-} > "$DST/SOURCE"
+} > "$ROOT/SOURCE"
 echo "synced from $SRC"

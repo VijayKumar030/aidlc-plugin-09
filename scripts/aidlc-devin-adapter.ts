@@ -2,8 +2,8 @@
 // aidlc-devin-adapter.ts — Devin lifecycle hook shim for AI-DLC engine hooks.
 //
 // Normalizes a Devin hook payload (stdin JSON) into the Claude Code hook
-// input shape the AI-DLC engine hooks in aidlc-core/hooks/ expect, then runs
-// `bun aidlc-core/tools/aidlc.ts engine hook <target>` as a subprocess. The
+// input shape the AI-DLC engine hooks in hooks/ expect, then runs
+// `bun tools/aidlc.ts engine hook <target>` as a subprocess. The
 // child's stdout (decision JSON, additionalContext) and exit code pass
 // through unchanged, so Devin's block/approve semantics are preserved.
 //
@@ -20,7 +20,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const PLUGIN_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const ENGINE = join(PLUGIN_ROOT, "aidlc-core", "tools", "aidlc.ts");
+const ENGINE = join(PLUGIN_ROOT, "tools", "aidlc.ts");
 
 // Devin tool_name -> Claude Code tool_name. Only mappings whose input shape
 // matches are listed; anything else passes through untouched and the engine

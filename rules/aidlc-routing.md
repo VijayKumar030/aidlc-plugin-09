@@ -11,7 +11,7 @@ The single `aidlc` skill applies this rule. Evaluate in order; the first match w
 
 | Request | Route |
 | --- | --- |
-| `/aidlc` or "run the full AI-DLC workflow" | Full workflow: every stage in `aidlc-core/aidlc-common/stages/INDEX.md` order, filtered by scope |
+| `/aidlc` or "run the full AI-DLC workflow" | Full workflow: every stage in `aidlc-common/stages/INDEX.md` order, filtered by scope |
 | `/aidlc <stage-slug>` (e.g. `/aidlc code-generation`) | That stage only; agent = the stage's `lead_agent` |
 | Names an agent (e.g. "use aidlc-quality-agent") | That agent only |
 
@@ -37,7 +37,7 @@ The single `aidlc` skill applies this rule. Evaluate in order; the first match w
 ## 3. Resolution rules
 
 - **Stage beats intent.** Once the stage is known, its `lead_agent` in
-  `aidlc-core/aidlc-common/stages/INDEX.md` is the agent. `support_agents` and `reviewer`
+  `aidlc-common/stages/INDEX.md` is the agent. `support_agents` and `reviewer`
   join only as that stage file directs.
 - **Ambiguous intent.** Pick the agent whose area covers the requested
   output (artifact), not the topic. If two still fit, ask the person once.

@@ -22,4 +22,4 @@ When running any AI-DLC stage:
    through the stage protocol's learnings step.
 
 The plugin's own copies of the memory templates live at
-`aidlc-core/memory/` (reference only — the project's space memory wins).
+`memory/` (reference only — the project's space memory wins).

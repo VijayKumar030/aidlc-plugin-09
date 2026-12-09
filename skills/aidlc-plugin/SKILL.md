@@ -15,8 +15,8 @@ using its **Step 4b — Full workflow** path:
 1. Run the three initialization stages (`workspace-scaffold`,
    `workspace-detection`, `state-init` — `lead_agent: orchestrator`, you run
    them directly), then `scope-definition` fixes the scope. Scope files are
-   `<plugin>/aidlc-core/scopes/`.
-2. Walk every stage in `<plugin>/aidlc-core/aidlc-common/stages/INDEX.md`
+   `<plugin>/scopes/`.
+2. Walk every stage in `<plugin>/aidlc-common/stages/INDEX.md`
    order — all 33 stages across initialization, ideation, inception,
    construction and operation. For each stage: skip it only if `scopes:`
    excludes the chosen scope or its `condition` does not hold (say so in one
