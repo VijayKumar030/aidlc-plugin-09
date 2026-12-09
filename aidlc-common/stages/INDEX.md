@@ -8,33 +8,33 @@ the stage files are authoritative. Order = phase order, then `requires_stage`.
 | 1 | initialization | workspace-scaffold | ALWAYS | inline | orchestrator | - | - | - | `initialization/workspace-scaffold.md` |
 | 2 | initialization | workspace-detection | ALWAYS | inline | orchestrator | - | - | - | `initialization/workspace-detection.md` |
 | 3 | initialization | state-init | ALWAYS | inline | orchestrator | - | - | - | `initialization/state-init.md` |
-| 4 | ideation | intent-capture | ALWAYS | inline | aidlc-product-agent | aidlc-architect-agent | aidlc-product-lead-agent | claim-sources, required-sections, upstream-coverage | `ideation/intent-capture.md` |
-| 5 | ideation | market-research | CONDITIONAL | inline | aidlc-product-agent | - | - | required-sections, upstream-coverage | `ideation/market-research.md` |
-| 6 | ideation | feasibility | CONDITIONAL | inline | aidlc-architect-agent | aidlc-aws-platform-agent, aidlc-compliance-agent | - | required-sections, upstream-coverage | `ideation/feasibility.md` |
-| 7 | ideation | scope-definition | ALWAYS | inline | aidlc-product-agent | aidlc-delivery-agent | - | required-sections, upstream-coverage | `ideation/scope-definition.md` |
-| 8 | ideation | team-formation | CONDITIONAL | inline | aidlc-delivery-agent | - | - | required-sections, upstream-coverage | `ideation/team-formation.md` |
-| 9 | ideation | rough-mockups | CONDITIONAL | inline | aidlc-design-agent | aidlc-product-agent | aidlc-product-lead-agent | required-sections, upstream-coverage | `ideation/rough-mockups.md` |
-| 10 | ideation | approval-handoff | ALWAYS | inline | aidlc-delivery-agent | aidlc-product-agent | - | required-sections, upstream-coverage | `ideation/approval-handoff.md` |
-| 11 | inception | reverse-engineering | CONDITIONAL | pipeline | aidlc-developer-agent | aidlc-architect-agent | - | required-sections, upstream-coverage | `inception/reverse-engineering.md` |
-| 12 | inception | practices-discovery | CONDITIONAL | subagent | aidlc-pipeline-deploy-agent | aidlc-quality-agent, aidlc-developer-agent, aidlc-devsecops-agent | - | required-sections, upstream-coverage | `inception/practices-discovery.md` |
-| 13 | inception | requirements-analysis | ALWAYS | inline | aidlc-product-agent | - | aidlc-product-lead-agent | required-sections, upstream-coverage | `inception/requirements-analysis.md` |
-| 14 | inception | user-stories | CONDITIONAL | mob | aidlc-product-agent | aidlc-design-agent, aidlc-developer-agent, aidlc-quality-agent | aidlc-product-lead-agent | required-sections, upstream-coverage, traceability | `inception/user-stories.md` |
-| 15 | inception | refined-mockups | CONDITIONAL | inline | aidlc-design-agent | aidlc-product-agent | aidlc-product-lead-agent | required-sections, upstream-coverage | `inception/refined-mockups.md` |
-| 16 | inception | domain-design | CONDITIONAL | inline | aidlc-architect-agent | aidlc-aws-platform-agent, aidlc-design-agent | aidlc-architecture-reviewer-agent | required-sections, upstream-coverage, traceability | `inception/domain-design.md` |
-| 17 | inception | units-generation | ALWAYS | inline | aidlc-architect-agent | aidlc-delivery-agent | aidlc-architecture-reviewer-agent | required-sections, upstream-coverage, traceability | `inception/units-generation.md` |
-| 18 | inception | contract-design | CONDITIONAL | inline | aidlc-architect-agent | aidlc-aws-platform-agent | aidlc-architecture-reviewer-agent | required-sections, upstream-coverage | `inception/contract-design.md` |
-| 19 | inception | delivery-planning | ALWAYS | inline | aidlc-delivery-agent | aidlc-architect-agent | - | required-sections, upstream-coverage | `inception/delivery-planning.md` |
-| 20 | construction | functional-design | CONDITIONAL | inline | aidlc-architect-agent | aidlc-developer-agent | aidlc-architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/functional-design.md` |
-| 21 | construction | nfr-requirements | CONDITIONAL | inline | aidlc-architect-agent | aidlc-devsecops-agent, aidlc-compliance-agent, aidlc-quality-agent | aidlc-architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/nfr-requirements.md` |
-| 22 | construction | nfr-design | CONDITIONAL | inline | aidlc-architect-agent | aidlc-aws-platform-agent | aidlc-architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/nfr-design.md` |
-| 23 | construction | infrastructure-design | CONDITIONAL | inline | aidlc-aws-platform-agent | aidlc-devsecops-agent, aidlc-compliance-agent | aidlc-architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/infrastructure-design.md` |
-| 24 | construction | code-generation | ALWAYS | subagent | aidlc-developer-agent | - | aidlc-architecture-reviewer-agent | required-sections, traceability | `construction/code-generation.md` |
-| 25 | construction | build-and-test | ALWAYS | inline | aidlc-quality-agent | aidlc-devsecops-agent | - | required-sections, upstream-coverage, type-check | `construction/build-and-test.md` |
-| 26 | construction | ci-pipeline | CONDITIONAL | inline | aidlc-pipeline-deploy-agent | - | - | required-sections, upstream-coverage, linter, type-check | `construction/ci-pipeline.md` |
-| 27 | operation | deployment-pipeline | CONDITIONAL | inline | aidlc-pipeline-deploy-agent | - | - | required-sections, upstream-coverage | `operation/deployment-pipeline.md` |
-| 28 | operation | environment-provisioning | CONDITIONAL | inline | aidlc-aws-platform-agent | aidlc-devsecops-agent, aidlc-compliance-agent | - | required-sections, upstream-coverage | `operation/environment-provisioning.md` |
-| 29 | operation | deployment-execution | CONDITIONAL | inline | aidlc-pipeline-deploy-agent | aidlc-developer-agent | - | required-sections, upstream-coverage | `operation/deployment-execution.md` |
-| 30 | operation | observability-setup | CONDITIONAL | inline | aidlc-operations-agent | - | - | required-sections, upstream-coverage | `operation/observability-setup.md` |
-| 31 | operation | incident-response | CONDITIONAL | inline | aidlc-operations-agent | - | - | required-sections, upstream-coverage | `operation/incident-response.md` |
-| 32 | operation | performance-validation | CONDITIONAL | inline | aidlc-quality-agent | - | - | required-sections, upstream-coverage | `operation/performance-validation.md` |
-| 33 | operation | feedback-optimization | CONDITIONAL | inline | aidlc-operations-agent | aidlc-aws-platform-agent | - | required-sections, upstream-coverage | `operation/feedback-optimization.md` |
+| 4 | ideation | intent-capture | ALWAYS | inline | product-agent | architect-agent | product-lead-agent | claim-sources, required-sections, upstream-coverage | `ideation/intent-capture.md` |
+| 5 | ideation | market-research | CONDITIONAL | inline | product-agent | - | - | required-sections, upstream-coverage | `ideation/market-research.md` |
+| 6 | ideation | feasibility | CONDITIONAL | inline | architect-agent | aws-platform-agent, compliance-agent | - | required-sections, upstream-coverage | `ideation/feasibility.md` |
+| 7 | ideation | scope-definition | ALWAYS | inline | product-agent | delivery-agent | - | required-sections, upstream-coverage | `ideation/scope-definition.md` |
+| 8 | ideation | team-formation | CONDITIONAL | inline | delivery-agent | - | - | required-sections, upstream-coverage | `ideation/team-formation.md` |
+| 9 | ideation | rough-mockups | CONDITIONAL | inline | design-agent | product-agent | product-lead-agent | required-sections, upstream-coverage | `ideation/rough-mockups.md` |
+| 10 | ideation | approval-handoff | ALWAYS | inline | delivery-agent | product-agent | - | required-sections, upstream-coverage | `ideation/approval-handoff.md` |
+| 11 | inception | reverse-engineering | CONDITIONAL | pipeline | developer-agent | architect-agent | - | required-sections, upstream-coverage | `inception/reverse-engineering.md` |
+| 12 | inception | practices-discovery | CONDITIONAL | subagent | pipeline-deploy-agent | quality-agent, developer-agent, devsecops-agent | - | required-sections, upstream-coverage | `inception/practices-discovery.md` |
+| 13 | inception | requirements-analysis | ALWAYS | inline | product-agent | - | product-lead-agent | required-sections, upstream-coverage | `inception/requirements-analysis.md` |
+| 14 | inception | user-stories | CONDITIONAL | mob | product-agent | design-agent, developer-agent, quality-agent | product-lead-agent | required-sections, upstream-coverage, traceability | `inception/user-stories.md` |
+| 15 | inception | refined-mockups | CONDITIONAL | inline | design-agent | product-agent | product-lead-agent | required-sections, upstream-coverage | `inception/refined-mockups.md` |
+| 16 | inception | domain-design | CONDITIONAL | inline | architect-agent | aws-platform-agent, design-agent | architecture-reviewer-agent | required-sections, upstream-coverage, traceability | `inception/domain-design.md` |
+| 17 | inception | units-generation | ALWAYS | inline | architect-agent | delivery-agent | architecture-reviewer-agent | required-sections, upstream-coverage, traceability | `inception/units-generation.md` |
+| 18 | inception | contract-design | CONDITIONAL | inline | architect-agent | aws-platform-agent | architecture-reviewer-agent | required-sections, upstream-coverage | `inception/contract-design.md` |
+| 19 | inception | delivery-planning | ALWAYS | inline | delivery-agent | architect-agent | - | required-sections, upstream-coverage | `inception/delivery-planning.md` |
+| 20 | construction | functional-design | CONDITIONAL | inline | architect-agent | developer-agent | architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/functional-design.md` |
+| 21 | construction | nfr-requirements | CONDITIONAL | inline | architect-agent | devsecops-agent, compliance-agent, quality-agent | architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/nfr-requirements.md` |
+| 22 | construction | nfr-design | CONDITIONAL | inline | architect-agent | aws-platform-agent | architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/nfr-design.md` |
+| 23 | construction | infrastructure-design | CONDITIONAL | inline | aws-platform-agent | devsecops-agent, compliance-agent | architecture-reviewer-agent | required-sections, upstream-coverage, linter, type-check, traceability | `construction/infrastructure-design.md` |
+| 24 | construction | code-generation | ALWAYS | subagent | developer-agent | - | architecture-reviewer-agent | required-sections, traceability | `construction/code-generation.md` |
+| 25 | construction | build-and-test | ALWAYS | inline | quality-agent | devsecops-agent | - | required-sections, upstream-coverage, type-check | `construction/build-and-test.md` |
+| 26 | construction | ci-pipeline | CONDITIONAL | inline | pipeline-deploy-agent | - | - | required-sections, upstream-coverage, linter, type-check | `construction/ci-pipeline.md` |
+| 27 | operation | deployment-pipeline | CONDITIONAL | inline | pipeline-deploy-agent | - | - | required-sections, upstream-coverage | `operation/deployment-pipeline.md` |
+| 28 | operation | environment-provisioning | CONDITIONAL | inline | aws-platform-agent | devsecops-agent, compliance-agent | - | required-sections, upstream-coverage | `operation/environment-provisioning.md` |
+| 29 | operation | deployment-execution | CONDITIONAL | inline | pipeline-deploy-agent | developer-agent | - | required-sections, upstream-coverage | `operation/deployment-execution.md` |
+| 30 | operation | observability-setup | CONDITIONAL | inline | operations-agent | - | - | required-sections, upstream-coverage | `operation/observability-setup.md` |
+| 31 | operation | incident-response | CONDITIONAL | inline | operations-agent | - | - | required-sections, upstream-coverage | `operation/incident-response.md` |
+| 32 | operation | performance-validation | CONDITIONAL | inline | quality-agent | - | - | required-sections, upstream-coverage | `operation/performance-validation.md` |
+| 33 | operation | feedback-optimization | CONDITIONAL | inline | operations-agent | aws-platform-agent | - | required-sections, upstream-coverage | `operation/feedback-optimization.md` |

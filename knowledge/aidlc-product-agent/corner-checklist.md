@@ -166,6 +166,6 @@ Apply only after the deployment-shape step says they are relevant.
 
 When a defect reaches testing or production and no condition here describes
 it, add the condition to the team's own knowledge
-(`aidlc/spaces/<active-space>/knowledge/aidlc-product-agent/`) so the next
+(`aidlc/spaces/<active-space>/knowledge/product-agent/`) so the next
 intent sweeps for it. The list improves from real findings, not from more
 questions.

@@ -3,10 +3,10 @@ slug: environment-provisioning
 phase: operation
 execution: CONDITIONAL
 condition: Execute when AWS environments need provisioning or validation
-lead_agent: aidlc-aws-platform-agent
+lead_agent: aws-platform-agent
 support_agents:
-  - aidlc-devsecops-agent
-  - aidlc-compliance-agent
+  - devsecops-agent
+  - compliance-agent
 mode: inline
 summary_confirmation: required
 produces:

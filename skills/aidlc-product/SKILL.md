@@ -6,15 +6,15 @@ argument-hint: "[request]"
 
 # aidlc-product
 
-Run the AI-DLC workflow with the `aidlc-product-agent.md` agent only.
+Run the AI-DLC workflow with the `product-agent.md` agent only.
 
 Let `<plugin>` be the directory two levels above this file. Read
 `<plugin>/skills/aidlc/SKILL.md` and follow it as the AI-DLC conductor, but
-route the request to agent `aidlc-product-agent.md` only:
+route the request to agent `product-agent.md` only:
 
-1. Read `<plugin>/agents/aidlc-product-agent.md` in full and adopt it.
+1. Read `<plugin>/agents/product-agent.md` in full and adopt it.
 2. Pick the stage(s) in `<plugin>/aidlc-common/stages/INDEX.md`
-   where `aidlc-product-agent.md` is `lead_agent` (or the single stage the person names),
+   where `product-agent.md` is `lead_agent` (or the single stage the person names),
    respecting `requires_stage` order.
 3. Run each stage per the conductor's Step 4a, ending at its approval gate.
 

@@ -156,13 +156,13 @@ export const DELEGATE_ADMITTED_VERBS: Readonly<Record<string, readonly string[]>
 
 // The work only one persona is dispatched to do, by persona: the Bolt worktree
 // create, merge and discard, and restore on the person's request, belong to
-// pipeline-deploy (agents/aidlc-pipeline-deploy-agent.md, Worktree Branch
+// pipeline-deploy (agents/pipeline-deploy-agent.md, Worktree Branch
 // Lifecycle; its branching-strategies.md). The kiro-ide row excludes these
 // from that persona's deny only; the refusals above do not read this table.
 export const DELEGATE_ROLE_ADMITTED_VERBS: Readonly<
   Record<string, Readonly<Record<string, readonly string[]>>>
 > = {
-  "aidlc-pipeline-deploy-agent": { "aidlc-worktree.ts": ["create", "merge", "discard", "restore"] },
+  "pipeline-deploy-agent": { "aidlc-worktree.ts": ["create", "merge", "discard", "restore"] },
 };
 
 export function delegateAdmittedVerbs(agent: string): Readonly<Record<string, readonly string[]>> {

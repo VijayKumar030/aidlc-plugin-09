@@ -3,9 +3,9 @@ slug: deployment-execution
 phase: operation
 execution: CONDITIONAL
 condition: Execute after deployment pipeline and environment are ready
-lead_agent: aidlc-pipeline-deploy-agent
+lead_agent: pipeline-deploy-agent
 support_agents:
-  - aidlc-developer-agent
+  - developer-agent
 mode: inline
 summary_confirmation: required
 produces:

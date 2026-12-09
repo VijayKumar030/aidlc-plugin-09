@@ -3,11 +3,11 @@ slug: requirements-analysis
 phase: inception
 execution: ALWAYS
 condition: Always executes — depth scales with project complexity
-lead_agent: aidlc-product-agent
+lead_agent: product-agent
 support_agents: []
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-product-lead-agent
+reviewer: product-lead-agent
 review_artifact: requirements
 reviewer_max_iterations: 2
 review_class: advisory
@@ -149,7 +149,7 @@ Evaluate coverage across six dimensions:
 Identify gaps in each dimension.
 
 At Standard and Comprehensive depth, sweep the User scenarios dimension with
-`{{HARNESS_DIR}}/knowledge/aidlc-product-agent/corner-checklist.md`: cross each
+`{{HARNESS_DIR}}/knowledge/product-agent/corner-checklist.md`: cross each
 component the request names with the conditions it touches. Carry every
 condition that applies into `requirements.md` as a requirement or acceptance
 criterion, an assumption with its reason, or an out-of-scope item. Ask about a

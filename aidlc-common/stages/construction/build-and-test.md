@@ -4,9 +4,9 @@ name: Build and Test
 phase: construction
 execution: ALWAYS
 condition: Always executes once after all per-unit stages are finished.
-lead_agent: aidlc-quality-agent
+lead_agent: quality-agent
 support_agents:
-  - aidlc-devsecops-agent
+  - devsecops-agent
 mode: inline
 produces:
   - build-instructions

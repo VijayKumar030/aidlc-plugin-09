@@ -3,10 +3,10 @@ slug: code-generation
 phase: construction
 execution: ALWAYS
 condition: Always executes for every unit in the execution plan.
-lead_agent: aidlc-developer-agent
+lead_agent: developer-agent
 support_agents: []
 mode: subagent
-reviewer: aidlc-architecture-reviewer-agent
+reviewer: architecture-reviewer-agent
 review_artifact: code-generation-plan
 reviewer_max_iterations: 2
 for_each: unit-of-work
@@ -451,13 +451,13 @@ steps. This may take several minutes ...") or says where an interrupted build
 picks up. Say it once before delegating if you have not yet; never count the
 plan's steps yourself.
 
-Delegate to Task tool with subagent_type="aidlc-developer-agent".
+Delegate to Task tool with subagent_type="developer-agent".
 
 Each Unit's build starts a new developer subagent. Never continue the developer
 of an earlier Unit by sending it a message: it still holds that earlier build in
 its context. The delegation prompt below carries everything it needs.
 
-The aidlc-developer-agent persona and its knowledge are loaded automatically by the named agent. Do NOT manually inject the persona in the prompt.
+The developer-agent persona and its knowledge are loaded automatically by the named agent. Do NOT manually inject the persona in the prompt.
 
 Include in the delegation prompt (the step's plan note says how the developer gets the
 plan and its test instructions; for a step with no plan note, start the message with the

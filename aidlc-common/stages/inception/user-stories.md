@@ -3,14 +3,14 @@ slug: user-stories
 phase: inception
 execution: CONDITIONAL
 condition: Execute when user-facing features, multiple personas, complex business logic, or cross-team work is involved. Skip for pure refactoring, isolated bug fixes, infrastructure-only changes, or developer tooling.
-lead_agent: aidlc-product-agent
+lead_agent: product-agent
 support_agents:
-  - aidlc-design-agent
-  - aidlc-developer-agent
-  - aidlc-quality-agent
+  - design-agent
+  - developer-agent
+  - quality-agent
 mode: mob
 summary_confirmation: required
-reviewer: aidlc-product-lead-agent
+reviewer: product-lead-agent
 review_artifact: stories
 reviewer_max_iterations: 2
 review_class: advisory
@@ -52,12 +52,12 @@ outputs: stories.md, personas.md, user-stories-assessment.md, traceability.json 
 
 ### Step 1: Load the Lead Persona (mob stage)
 
-The step carries the aidlc-product-agent persona (`directive.lead_persona`); work
+The step carries the product-agent persona (`directive.lead_persona`); work
 this stage as that agent. Read every path in `directive.inline_context_paths` per
 the stage protocol: for this mob it holds the product agent's shared and role
 knowledge only. The product manager owns the inline draft and integration work.
 
-This stage runs `mode: mob` (stage-protocol-ensemble.md §5 "Multi-agent stages"): the support agents (aidlc-design-agent for user experience, aidlc-developer-agent for implementability, aidlc-quality-agent for testability) are NOT voices to adopt — they are dispatched as independent participants during PART 2. Do not load their personas into your own context.
+This stage runs `mode: mob` (stage-protocol-ensemble.md §5 "Multi-agent stages"): the support agents (design-agent for user experience, developer-agent for implementability, quality-agent for testability) are NOT voices to adopt — they are dispatched as independent participants during PART 2. Do not load their personas into your own context.
 
 ### Step 2: Validate User Stories Are Needed
 

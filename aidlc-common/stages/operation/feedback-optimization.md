@@ -4,9 +4,9 @@ name: Feedback & Optimization
 phase: operation
 execution: CONDITIONAL
 condition: Execute when ongoing operational monitoring and optimization are needed
-lead_agent: aidlc-operations-agent
+lead_agent: operations-agent
 support_agents:
-  - aidlc-aws-platform-agent
+  - aws-platform-agent
 mode: inline
 summary_confirmation: required
 produces:

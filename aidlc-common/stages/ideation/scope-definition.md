@@ -3,9 +3,9 @@ slug: scope-definition
 phase: ideation
 execution: ALWAYS
 condition: Always executes — defines the scope boundary and prioritized backlog
-lead_agent: aidlc-product-agent
+lead_agent: product-agent
 support_agents:
-  - aidlc-delivery-agent
+  - delivery-agent
 mode: inline
 summary_confirmation: required
 produces:

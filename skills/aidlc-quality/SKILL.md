@@ -6,15 +6,15 @@ argument-hint: "[request]"
 
 # aidlc-quality
 
-Run the AI-DLC workflow with the `aidlc-quality-agent.md` agent only.
+Run the AI-DLC workflow with the `quality-agent.md` agent only.
 
 Let `<plugin>` be the directory two levels above this file. Read
 `<plugin>/skills/aidlc/SKILL.md` and follow it as the AI-DLC conductor, but
-route the request to agent `aidlc-quality-agent.md` only:
+route the request to agent `quality-agent.md` only:
 
-1. Read `<plugin>/agents/aidlc-quality-agent.md` in full and adopt it.
+1. Read `<plugin>/agents/quality-agent.md` in full and adopt it.
 2. Pick the stage(s) in `<plugin>/aidlc-common/stages/INDEX.md`
-   where `aidlc-quality-agent.md` is `lead_agent` (or the single stage the person names),
+   where `quality-agent.md` is `lead_agent` (or the single stage the person names),
    respecting `requires_stage` order.
 3. Run each stage per the conductor's Step 4a, ending at its approval gate.
 

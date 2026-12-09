@@ -3,9 +3,9 @@ slug: reverse-engineering
 phase: inception
 execution: CONDITIONAL
 condition: Execute when project is brownfield. On rerun the Step 1 guard checks store freshness (codekb-scope-diff) - verified-CURRENT stores may be reused by human choice, anything else rescans. Skip for greenfield projects.
-lead_agent: aidlc-developer-agent
+lead_agent: developer-agent
 support_agents:
-  - aidlc-architect-agent
+  - architect-agent
 mode: pipeline
 produces:
   - business-overview
@@ -217,8 +217,8 @@ Only after every repository decision has been resolved:
 
 ### Step 2: Developer Code Scan
 
-Delegate to Task tool with aidlc-developer-agent:
-- subagent_type="aidlc-developer-agent"
+Delegate to Task tool with developer-agent:
+- subagent_type="developer-agent"
 - The agent persona and knowledge are loaded automatically. Do NOT manually inject the persona.
 - Include workspace state from aidlc-state.md as context
 
@@ -275,12 +275,12 @@ IDE and tool caches even where nothing ignores them (for example .NET `bin/` and
 `obj/` beside a project file), without opening them. The scan only reads the
 code: it runs none of the project's tests, builds or programs unless the person
 asked for that. The "What to Skip" section of
-`{{HARNESS_DIR}}/knowledge/aidlc-developer-agent/code-analysis-guide.md` lists
+`{{HARNESS_DIR}}/knowledge/developer-agent/code-analysis-guide.md` lists
 them and says how the files beside a folder tell when one of those names holds
 hand-written code.
 
 Developer writes the structured scan results following the Developer Code Scan
-Template in `{{HARNESS_DIR}}/knowledge/aidlc-developer-agent/re-artifacts.md`:
+Template in `{{HARNESS_DIR}}/knowledge/developer-agent/re-artifacts.md`:
 
 - Unrecorded project-root repo (no repo is registered, and `codekb-path`
   prints the name it gives the project folder):
@@ -311,11 +311,11 @@ candidate described in this step: dispatch the developer with a brief that
 covers both the Step 2 scan AND this step's synthesis spec (same write-behavior
 rules, same staging-directory contract below).
 
-Delegate to Task tool with aidlc-architect-agent:
-- subagent_type="aidlc-architect-agent"
+Delegate to Task tool with architect-agent:
+- subagent_type="architect-agent"
 - The agent persona and knowledge are loaded automatically. Do NOT manually inject the persona.
 - Pass the developer scan handoff path, not its body; the architect reads that file
-- Pass the template path, `{{HARNESS_DIR}}/knowledge/aidlc-developer-agent/re-artifacts.md`:
+- Pass the template path, `{{HARNESS_DIR}}/knowledge/developer-agent/re-artifacts.md`:
   the architect writes the nine artifacts and the Scope of Analysis block from it
 - Include workspace state from aidlc-state.md
 - Pass the snapshot's `head_commit` for the Run Record
@@ -324,7 +324,7 @@ Delegate to Task tool with aidlc-architect-agent:
 - Tell the architect that when it checks the project's source it follows the
   developer's rule: it leaves AI-DLC's own install and every folder the "What
   to Skip" section of
-  `{{HARNESS_DIR}}/knowledge/aidlc-developer-agent/code-analysis-guide.md`
+  `{{HARNESS_DIR}}/knowledge/developer-agent/code-analysis-guide.md`
   skips (for example .NET `bin/` and `obj/` beside a project file) unlisted
   and unopened, and names none of their files in the artifacts
 
@@ -337,7 +337,7 @@ Architect synthesizes scan results into a complete 9-artifact candidate:
 6. **technology-stack.md** — Languages, frameworks, libraries with versions
 7. **dependencies.md** — External dependencies, internal cross-package dependencies
 8. **code-quality-assessment.md** — Test coverage, linting, CI/CD, documentation quality, tech debt
-9. **reverse-engineering-timestamp.md** - Records when reverse engineering was performed (date, commit hash if available) under a `## Run Record` heading and MUST end with the structured `## Scope of Analysis` block, both from the template in `{{HARNESS_DIR}}/knowledge/aidlc-developer-agent/re-artifacts.md`. Fill it from the developer's Scan Coverage and, for a focused merge, the existing store according to the rules below - it records what is ACTUALLY verified deeply, not what was aspired to. This is the freshness/staleness marker the Step 1 rerun guard reads.
+9. **reverse-engineering-timestamp.md** - Records when reverse engineering was performed (date, commit hash if available) under a `## Run Record` heading and MUST end with the structured `## Scope of Analysis` block, both from the template in `{{HARNESS_DIR}}/knowledge/developer-agent/re-artifacts.md`. Fill it from the developer's Scan Coverage and, for a focused merge, the existing store according to the rules below - it records what is ACTUALLY verified deeply, not what was aspired to. This is the freshness/staleness marker the Step 1 rerun guard reads.
 
 Choose the write behavior recorded in Step 1:
 

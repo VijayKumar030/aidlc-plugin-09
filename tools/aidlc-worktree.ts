@@ -3,7 +3,7 @@
 // Subcommands: create, merge, discard, restore, purge, list, verify, info.
 // Discard parks source before audit-first removal (audit-of-intent — see
 // docs/reference/12-state-machine.md § Audit-first atomicity).
-// The orchestrator dispatches aidlc-pipeline-deploy-agent
+// The orchestrator dispatches pipeline-deploy-agent
 // to read team practices, the agent invokes this tool with resolved flags,
 // then the orchestrator calls `verify` as a deterministic post-dispatch
 // backstop confirming the audit event landed.

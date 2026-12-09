@@ -17,17 +17,17 @@ Files placed in these directories are loaded by agents during every stage (after
 | Directory | Purpose | Example files |
 |-----------|---------|---------------|
 | `shared/` | Team-wide standards | coding-standards.md, api-conventions.md |
-| `aidlc-architect-agent/` | Architecture decisions | tech-stack.md, infrastructure-preferences.md |
-| `aidlc-developer-agent/` | Coding patterns | db-conventions.md, error-handling.md |
-| `aidlc-quality-agent/` | Testing standards | test-strategy.md, coverage-requirements.md |
-| `aidlc-design-agent/` | UX/UI guidelines | design-system.md, accessibility.md |
-| `aidlc-product-agent/` | Product context | roadmap.md, personas.md |
-| `aidlc-devsecops-agent/` | Security policies | security-baseline.md, compliance-rules.md |
-| `aidlc-operations-agent/` | Ops runbooks | monitoring.md, incident-response.md |
-| `aidlc-compliance-agent/` | Compliance standards | data-governance.md, audit-requirements.md |
-| `aidlc-aws-platform-agent/` | Cloud infrastructure | account-structure.md, service-limits.md |
-| `aidlc-pipeline-deploy-agent/` | CI/CD configuration | pipeline-standards.md, deployment-gates.md |
-| `aidlc-delivery-agent/` | Project management | sprint-cadence.md, definition-of-done.md |
+| `architect-agent/` | Architecture decisions | tech-stack.md, infrastructure-preferences.md |
+| `developer-agent/` | Coding patterns | db-conventions.md, error-handling.md |
+| `quality-agent/` | Testing standards | test-strategy.md, coverage-requirements.md |
+| `design-agent/` | UX/UI guidelines | design-system.md, accessibility.md |
+| `product-agent/` | Product context | roadmap.md, personas.md |
+| `devsecops-agent/` | Security policies | security-baseline.md, compliance-rules.md |
+| `operations-agent/` | Ops runbooks | monitoring.md, incident-response.md |
+| `compliance-agent/` | Compliance standards | data-governance.md, audit-requirements.md |
+| `aws-platform-agent/` | Cloud infrastructure | account-structure.md, service-limits.md |
+| `pipeline-deploy-agent/` | CI/CD configuration | pipeline-standards.md, deployment-gates.md |
+| `delivery-agent/` | Project management | sprint-cadence.md, definition-of-done.md |
 
 ## Format
 

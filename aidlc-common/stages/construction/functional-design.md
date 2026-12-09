@@ -3,12 +3,12 @@ slug: functional-design
 phase: construction
 execution: CONDITIONAL
 condition: New data models, complex business logic, or business rules need design. Skip if simple logic changes with no new business logic.
-lead_agent: aidlc-architect-agent
+lead_agent: architect-agent
 support_agents:
-  - aidlc-developer-agent
+  - developer-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-architecture-reviewer-agent
+reviewer: architecture-reviewer-agent
 review_artifact: functional-spec
 reviewer_max_iterations: 2
 for_each: unit-of-work
@@ -98,7 +98,7 @@ Focus areas:
 - Business rules, constraints, and validation logic
 - Data flow and transformations
 - Integration points with other units or external systems
-- Error handling and edge cases (at Standard and Comprehensive depth, sweep each component against `{{HARNESS_DIR}}/knowledge/aidlc-product-agent/corner-checklist.md`; corners the requirements already settled carry forward, and only open corners that need the user's judgement become questions)
+- Error handling and edge cases (at Standard and Comprehensive depth, sweep each component against `{{HARNESS_DIR}}/knowledge/product-agent/corner-checklist.md`; corners the requirements already settled carry forward, and only open corners that need the user's judgement become questions)
 - Frontend Components (component hierarchy, props/state, interaction flows, form validation)
 - Business Scenarios (end-to-end user journeys, happy/unhappy paths, concurrency edge cases)
 

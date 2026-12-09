@@ -70,20 +70,20 @@ skill names. Every AI-DLC agent has a direct command:
 | --- | --- |
 | `/aidlc-plugin` | Full 33-stage lifecycle (all phases, scope-filtered) |
 | `/aidlc` | Conductor: full workflow, one stage, or one agent |
-| `/aidlc-architect`, `/aidlc-architecture` | `aidlc-architect-agent` |
-| `/aidlc-architecture-reviewer` | `aidlc-architecture-reviewer-agent` |
-| `/aidlc-aws-platform` | `aidlc-aws-platform-agent` |
-| `/aidlc-compliance` | `aidlc-compliance-agent` |
-| `/aidlc-composer` | `aidlc-composer-agent` |
-| `/aidlc-delivery` | `aidlc-delivery-agent` |
-| `/aidlc-design` | `aidlc-design-agent` |
-| `/aidlc-developer` | `aidlc-developer-agent` |
-| `/aidlc-devsecops` | `aidlc-devsecops-agent` |
-| `/aidlc-operations` | `aidlc-operations-agent` |
-| `/aidlc-pipeline-deploy` | `aidlc-pipeline-deploy-agent` |
-| `/aidlc-product` | `aidlc-product-agent` |
-| `/aidlc-product-lead` | `aidlc-product-lead-agent` |
-| `/aidlc-quality`, `/aidlc-testing` | `aidlc-quality-agent` |
+| `/aidlc-architect`, `/aidlc-architecture` | `architect-agent` |
+| `/aidlc-architecture-reviewer` | `architecture-reviewer-agent` |
+| `/aidlc-aws-platform` | `aws-platform-agent` |
+| `/aidlc-compliance` | `compliance-agent` |
+| `/aidlc-composer` | `composer-agent` |
+| `/aidlc-delivery` | `delivery-agent` |
+| `/aidlc-design` | `design-agent` |
+| `/aidlc-developer` | `developer-agent` |
+| `/aidlc-devsecops` | `devsecops-agent` |
+| `/aidlc-operations` | `operations-agent` |
+| `/aidlc-pipeline-deploy` | `pipeline-deploy-agent` |
+| `/aidlc-product` | `product-agent` |
+| `/aidlc-product-lead` | `product-lead-agent` |
+| `/aidlc-quality`, `/aidlc-testing` | `quality-agent` |
 
 The 14 agent profiles are also registered as Devin custom subagents
 (`<plugin>:<agent-name>`), so they appear in the agent picker in addition to

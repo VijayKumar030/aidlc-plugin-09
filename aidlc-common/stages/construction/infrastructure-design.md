@@ -3,13 +3,13 @@ slug: infrastructure-design
 phase: construction
 execution: CONDITIONAL
 condition: Infrastructure services need mapping, deployment architecture required, or cloud resources needed. Skip if no infrastructure changes and infrastructure already defined.
-lead_agent: aidlc-aws-platform-agent
+lead_agent: aws-platform-agent
 support_agents:
-  - aidlc-devsecops-agent
-  - aidlc-compliance-agent
+  - devsecops-agent
+  - compliance-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-architecture-reviewer-agent
+reviewer: architecture-reviewer-agent
 review_artifact: cicd-pipeline
 reviewer_max_iterations: 2
 for_each: unit-of-work

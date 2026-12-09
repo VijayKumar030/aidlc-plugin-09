@@ -1,6 +1,6 @@
 # Branching Strategies
 
-A menu of common branching strategies, what they look like, when to use them, and how AIDLC's Construction worktrees map onto each. When the orchestrator dispatches aidlc-pipeline-deploy-agent at Bolt boundaries, this file is the menu the agent surveys to map a team's affirmed branching strategy onto the `aidlc-worktree` tool's flags.
+A menu of common branching strategies, what they look like, when to use them, and how AIDLC's Construction worktrees map onto each. When the orchestrator dispatches pipeline-deploy-agent at Bolt boundaries, this file is the menu the agent surveys to map a team's affirmed branching strategy onto the `aidlc-worktree` tool's flags.
 
 > **Reading practices:** see `knowledge/aidlc-shared/rules-reading.md` for empty-template detection, semantic-topic matching, and the active-space `project.md → team.md → org.md → hardcoded defaults` fallback chain. In the runbooks below, those files live under `aidlc/spaces/<active-space>/memory/`.
 >
@@ -135,7 +135,7 @@ When dispatched for GitFlow:
 
 - **`<integration>` branch missing locally.** Pre-audit error; tool refuses to invent the branch.
 - **Wrong cwd on merge.** Defensive HEAD check fails: `expected branch <integration>, found <actual>`. Caller must `cd` to the main checkout and `git checkout <integration>` first.
-- **Hotfix merge to second target forgotten.** Out-of-scope for `aidlc-worktree`; orchestrator's aidlc-pipeline-deploy-agent dispatch should always include the second-target reminder in `notes`.
+- **Hotfix merge to second target forgotten.** Out-of-scope for `aidlc-worktree`; orchestrator's pipeline-deploy-agent dispatch should always include the second-target reminder in `notes`.
 
 ---
 
@@ -221,7 +221,7 @@ When dispatched for Monorepo:
 
 ## Response contract
 
-When the orchestrator dispatches aidlc-pipeline-deploy-agent for a worktree create or merge, the agent invokes `aidlc-worktree` directly and reports the JSON envelope below back to the orchestrator.
+When the orchestrator dispatches pipeline-deploy-agent for a worktree create or merge, the agent invokes `aidlc-worktree` directly and reports the JSON envelope below back to the orchestrator.
 
 ### Create response (success)
 
@@ -507,7 +507,7 @@ owner's record-directory name and space.
 
 ## How AIDLC reads strategy from team practices
 
-When a Bolt starts or completes, the orchestrator dispatches a Task call to **aidlc-pipeline-deploy-agent** with two inputs:
+When a Bolt starts or completes, the orchestrator dispatches a Task call to **pipeline-deploy-agent** with two inputs:
 
 1. The resolved `## Way of Working` statement from `aidlc/spaces/<active-space>/memory/{project,team,org}.md` (fallback chain in `shared/rules-reading.md`).
 2. The Bolt's metadata (slug, source branch, optional target-line hint for release-branch teams).

@@ -3,11 +3,11 @@ slug: practices-discovery
 phase: inception
 execution: CONDITIONAL
 condition: Always rerun for freshness. Brownfield discovers from evidence + reverse-engineering artifacts. Greenfield prompts user via structured questions using org.md defaults.
-lead_agent: aidlc-pipeline-deploy-agent
+lead_agent: pipeline-deploy-agent
 support_agents:
-  - aidlc-quality-agent
-  - aidlc-developer-agent
-  - aidlc-devsecops-agent
+  - quality-agent
+  - developer-agent
+  - devsecops-agent
 mode: subagent
 summary_confirmation: required
 produces:
@@ -83,7 +83,7 @@ scope's compiled plan marks `practices-discovery` as `SKIP`.
 
 ### Step 2: Lead Draft (Always)
 
-Delegate the first turn to `aidlc-pipeline-deploy-agent`. The lead loads its own
+Delegate the first turn to `pipeline-deploy-agent`. The lead loads its own
 persona and knowledge; pass paths, not pasted persona prose.
 
 - **Brownfield:** inspect git history, CI/deployment configuration, and the
@@ -113,11 +113,11 @@ collaborators switch is off for this scope, so the lead works alone
 the interview resolves them, and no spoke review runs. The full roster, when
 present, is:
 
-- **aidlc-quality-agent** - assess testing posture, coverage tooling, CI
+- **quality-agent** - assess testing posture, coverage tooling, CI
   quality gates, test/code patterns, and gaps the interview must resolve.
-- **aidlc-developer-agent** - assess naming, layer boundaries, error handling,
+- **developer-agent** - assess naming, layer boundaries, error handling,
   file organization, and code-style conventions.
-- **aidlc-devsecops-agent** - assess lint/format rules, SAST/DAST, secret and
+- **devsecops-agent** - assess lint/format rules, SAST/DAST, secret and
   dependency scanning, and supply-chain controls.
 
 Each dispatched support agent writes:
@@ -173,7 +173,7 @@ following the standard non-gate question flow.
 
 ### Step 5: Lead Integration
 
-Delegate a final integration turn to `aidlc-pipeline-deploy-agent`. Pass the
+Delegate a final integration turn to `pipeline-deploy-agent`. Pass the
 lead draft paths, every contribution path produced in Step 3 (none when the
 lead works alone), and the completed interview file. The lead alone updates the
 four declared artifacts:

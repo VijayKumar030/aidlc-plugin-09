@@ -82,8 +82,8 @@ export type DispatchRuleResult = {
 };
 
 const DISPATCH_TOOLS = new Set(["task", "agent", "spawn_agent", "subagent"]);
-const EXEMPT_AGENTS = new Set(["aidlc-composer-agent"]);
-const DEVELOPER_AGENT = "aidlc-developer-agent";
+const EXEMPT_AGENTS = new Set(["composer-agent"]);
+const DEVELOPER_AGENT = "developer-agent";
 // Keep hook stdout comfortably below the smallest observed subprocess capture
 // ceiling. Oversized bundles fail before writing so callers receive complete
 // repair guidance instead of a truncated, invalid JSON response.

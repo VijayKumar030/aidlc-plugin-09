@@ -3,12 +3,12 @@ slug: contract-design
 phase: inception
 execution: CONDITIONAL
 condition: Execute when the system has any formal contract to pin down — an inter-unit boundary (more than one unit that must integrate) OR a unit that exposes a public/external API consumed outside the system. Skip only for a single self-contained unit with no inter-unit boundaries and no externally consumed API.
-lead_agent: aidlc-architect-agent
+lead_agent: architect-agent
 support_agents:
-  - aidlc-aws-platform-agent
+  - aws-platform-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-architecture-reviewer-agent
+reviewer: architecture-reviewer-agent
 review_artifact: contract-summary
 reviewer_max_iterations: 2
 review_class: advisory

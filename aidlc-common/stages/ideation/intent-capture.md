@@ -4,12 +4,12 @@ name: Intent Capture & Framing
 phase: ideation
 execution: ALWAYS
 condition: First stage of every workflow — establishes the initiative's foundation
-lead_agent: aidlc-product-agent
+lead_agent: product-agent
 support_agents:
-  - aidlc-architect-agent
+  - architect-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-product-lead-agent
+reviewer: product-lead-agent
 review_artifact: intent-statement
 reviewer_max_iterations: 2
 review_class: advisory

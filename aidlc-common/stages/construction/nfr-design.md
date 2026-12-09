@@ -4,12 +4,12 @@ name: NFR Design
 phase: construction
 execution: CONDITIONAL
 condition: NFR Requirements was executed and NFR patterns need design. Skip if NFR Requirements was skipped.
-lead_agent: aidlc-architect-agent
+lead_agent: architect-agent
 support_agents:
-  - aidlc-aws-platform-agent
+  - aws-platform-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-architecture-reviewer-agent
+reviewer: architecture-reviewer-agent
 review_artifact: security-design
 reviewer_max_iterations: 2
 for_each: unit-of-work

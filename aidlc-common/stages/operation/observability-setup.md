@@ -3,7 +3,7 @@ slug: observability-setup
 phase: operation
 execution: CONDITIONAL
 condition: Execute when monitoring, dashboards, alarms, or tracing need configuration
-lead_agent: aidlc-operations-agent
+lead_agent: operations-agent
 support_agents: []
 mode: inline
 summary_confirmation: required

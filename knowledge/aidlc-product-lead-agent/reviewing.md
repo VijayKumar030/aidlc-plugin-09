@@ -71,7 +71,7 @@ Use this exact format:
 ## Review
 
 **Verdict:** READY | NOT-READY
-**Reviewer:** aidlc-product-lead-agent
+**Reviewer:** product-lead-agent
 **Date:** [the UTC time the dispatch brief names on its `Date for this review:` line]
 **Iteration:** [1, 2, etc.]
 **Verdict Dictated:** yes | no

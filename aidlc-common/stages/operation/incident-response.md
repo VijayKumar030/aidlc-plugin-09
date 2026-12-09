@@ -3,7 +3,7 @@ slug: incident-response
 phase: operation
 execution: CONDITIONAL
 condition: Execute when operational runbooks and incident response procedures are needed
-lead_agent: aidlc-operations-agent
+lead_agent: operations-agent
 support_agents: []
 mode: inline
 summary_confirmation: required

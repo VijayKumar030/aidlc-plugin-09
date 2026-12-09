@@ -90,7 +90,7 @@ Use this exact format:
 ## Review
 
 **Verdict:** READY | NOT-READY
-**Reviewer:** aidlc-architecture-reviewer-agent
+**Reviewer:** architecture-reviewer-agent
 **Date:** [the UTC time the dispatch brief names on its `Date for this review:` line]
 **Iteration:** [1, 2, etc.]
 **Verdict Dictated:** yes | no

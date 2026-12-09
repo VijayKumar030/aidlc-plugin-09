@@ -3,7 +3,7 @@ slug: deployment-pipeline
 phase: operation
 execution: CONDITIONAL
 condition: Execute when CD pipeline needs creation or significant modification
-lead_agent: aidlc-pipeline-deploy-agent
+lead_agent: pipeline-deploy-agent
 support_agents: []
 mode: inline
 summary_confirmation: required

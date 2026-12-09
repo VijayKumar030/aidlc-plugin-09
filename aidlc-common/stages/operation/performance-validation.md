@@ -3,7 +3,7 @@ slug: performance-validation
 phase: operation
 execution: CONDITIONAL
 condition: Execute when NFR performance targets need validation under load
-lead_agent: aidlc-quality-agent
+lead_agent: quality-agent
 support_agents: []
 mode: inline
 summary_confirmation: required

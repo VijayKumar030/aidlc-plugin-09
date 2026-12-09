@@ -203,7 +203,7 @@ export { questionsFileHasPendingPlanApproval } from "../tools/aidlc-testing-post
 const HOOK_NAME = "plan-approval-guard";
 
 const GUARDED_STAGE = "code-generation";
-const GUARDED_AGENT = "aidlc-developer-agent";
+const GUARDED_AGENT = "developer-agent";
 const STAGE_TARGET = "stage-level";
 // Shells and evaluators that run text the lexer does not read: what such a
 // command writes is not visible, so it keeps the build's verdict.

@@ -3,13 +3,13 @@ slug: domain-design
 phase: inception
 execution: CONDITIONAL
 condition: Execute when new components or logical building blocks are needed. Skip when changes are modifications to existing components only.
-lead_agent: aidlc-architect-agent
+lead_agent: architect-agent
 support_agents:
-  - aidlc-aws-platform-agent
-  - aidlc-design-agent
+  - aws-platform-agent
+  - design-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-architecture-reviewer-agent
+reviewer: architecture-reviewer-agent
 review_artifact: components
 reviewer_max_iterations: 2
 review_class: advisory

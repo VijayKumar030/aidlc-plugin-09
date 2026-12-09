@@ -4,10 +4,10 @@ name: Feasibility & Constraints
 phase: ideation
 execution: CONDITIONAL
 condition: Execute when there are integration constraints, regulatory requirements, or significant technical uncertainty. Skip for trivial changes with no technical risk.
-lead_agent: aidlc-architect-agent
+lead_agent: architect-agent
 support_agents:
-  - aidlc-aws-platform-agent
-  - aidlc-compliance-agent
+  - aws-platform-agent
+  - compliance-agent
 mode: inline
 summary_confirmation: required
 produces:
@@ -69,7 +69,7 @@ Run ambiguity detection and contradiction analysis.
 
 Create feasibility assessment (technical viability, risk analysis), constraint register (technical, organizational, regulatory), and RAID log (Risks, Assumptions, Issues, Dependencies).
 
-The orchestrator will pass these artifacts to aidlc-aws-platform-agent for AWS landscape assessment and aidlc-compliance-agent for regulatory scanning, then synthesize all inputs.
+The orchestrator will pass these artifacts to aws-platform-agent for AWS landscape assessment and compliance-agent for regulatory scanning, then synthesize all inputs.
 
 ### Step 5: Completion Handoff
 

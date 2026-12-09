@@ -4,9 +4,9 @@ name: Approval & Handoff
 phase: ideation
 execution: ALWAYS
 condition: Always executes — compiles all Ideation artifacts into initiative brief for approval
-lead_agent: aidlc-delivery-agent
+lead_agent: delivery-agent
 support_agents:
-  - aidlc-product-agent
+  - product-agent
 mode: inline
 summary_confirmation: required
 produces:

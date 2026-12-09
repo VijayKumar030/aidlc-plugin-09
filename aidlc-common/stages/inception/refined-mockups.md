@@ -3,12 +3,12 @@ slug: refined-mockups
 phase: inception
 execution: CONDITIONAL
 condition: Execute when user-facing UI exists; for APIs, refine interaction diagrams
-lead_agent: aidlc-design-agent
+lead_agent: design-agent
 support_agents:
-  - aidlc-product-agent
+  - product-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-product-lead-agent
+reviewer: product-lead-agent
 review_artifact: mockups
 reviewer_max_iterations: 2
 review_class: advisory
@@ -75,7 +75,7 @@ Validate design decisions against user stories and requirements for consistency.
 
 ### Step 4: Generate Artifacts
 
-Create mid-to-high fidelity mockups (per user story/screen), interaction specification document (use `{{HARNESS_DIR}}/knowledge/aidlc-design-agent/component-spec-template.md` as the format for component-level specifications), design system mapping, responsive behavior specification, and accessibility compliance checklist.
+Create mid-to-high fidelity mockups (per user story/screen), interaction specification document (use `{{HARNESS_DIR}}/knowledge/design-agent/component-spec-template.md` as the format for component-level specifications), design system mapping, responsive behavior specification, and accessibility compliance checklist.
 
 For non-UI: create API developer experience specification.
 

@@ -3,12 +3,12 @@ slug: rough-mockups
 phase: ideation
 execution: CONDITIONAL
 condition: Execute when user-facing UI is part of the initiative; for API/backend, produce system interaction diagrams. Skip for non-UI, API-only, or infrastructure-only initiatives.
-lead_agent: aidlc-design-agent
+lead_agent: design-agent
 support_agents:
-  - aidlc-product-agent
+  - product-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-product-lead-agent
+reviewer: product-lead-agent
 review_artifact: wireframes
 reviewer_max_iterations: 2
 review_class: advisory

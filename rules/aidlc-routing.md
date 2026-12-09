@@ -13,26 +13,26 @@ The single `aidlc` skill applies this rule. Evaluate in order; the first match w
 | --- | --- |
 | `/aidlc` or "run the full AI-DLC workflow" | Full workflow: every stage in `aidlc-common/stages/INDEX.md` order, filtered by scope |
 | `/aidlc <stage-slug>` (e.g. `/aidlc code-generation`) | That stage only; agent = the stage's `lead_agent` |
-| Names an agent (e.g. "use aidlc-quality-agent") | That agent only |
+| Names an agent (e.g. "use quality-agent") | That agent only |
 
 ## 2. Intent routing (no command, no agent name)
 
 | SDLC area | Signals | Agent | Typical stages |
 | --- | --- | --- | --- |
-| Requirements | idea, intent, scope, requirements, user stories, market research | `aidlc-product-agent` | intent-capture, market-research, scope-definition, requirements-analysis, user-stories |
-| Requirements Review | review/challenge requirements, stories or UX | `aidlc-product-lead-agent` | reviewer of ideation/inception product artifacts |
-| Design | UX, UI, wireframes, mockups, accessibility | `aidlc-design-agent` | rough-mockups, refined-mockups |
-| Architecture | feasibility, components, domain model, contracts, NFRs, ADRs | `aidlc-architect-agent` | feasibility, domain-design, units-generation, contract-design, functional-design, nfr-requirements, nfr-design |
-| Architecture Review | review/critique an architecture, design or code plan | `aidlc-architecture-reviewer-agent` | reviewer of stages with `reviewer: aidlc-architecture-reviewer-agent` |
-| Cloud Platform | AWS, infrastructure design, environments | `aidlc-aws-platform-agent` | infrastructure-design, environment-provisioning |
-| Development | implement, code, refactor, fix, reverse engineering | `aidlc-developer-agent` | reverse-engineering, code-generation |
-| Testing | tests, test strategy, build and test, performance | `aidlc-quality-agent` | build-and-test, performance-validation |
-| Security | threat model, vulnerabilities, secure design, DevSecOps | `aidlc-devsecops-agent` | support on practices-discovery, nfr-requirements, infrastructure-design, build-and-test, environment-provisioning |
-| Deployment | CI/CD, pipeline, release, deploy, rollout | `aidlc-pipeline-deploy-agent` | practices-discovery, ci-pipeline, deployment-pipeline, deployment-execution |
-| Operations | monitoring, observability, incidents, SRE, feedback | `aidlc-operations-agent` | observability-setup, incident-response, feedback-optimization |
-| Compliance | regulation, privacy, data classification, audit | `aidlc-compliance-agent` | support on feasibility, nfr-requirements, infrastructure-design, environment-provisioning |
-| Delivery Governance | team, plan, Bolts, sequencing, handoffs | `aidlc-delivery-agent` | team-formation, delivery-planning, approval-handoff |
-| Workflow composition | "which stages do I need", tailor the workflow | `aidlc-composer-agent` | scope-definition (plan composition) |
+| Requirements | idea, intent, scope, requirements, user stories, market research | `product-agent` | intent-capture, market-research, scope-definition, requirements-analysis, user-stories |
+| Requirements Review | review/challenge requirements, stories or UX | `product-lead-agent` | reviewer of ideation/inception product artifacts |
+| Design | UX, UI, wireframes, mockups, accessibility | `design-agent` | rough-mockups, refined-mockups |
+| Architecture | feasibility, components, domain model, contracts, NFRs, ADRs | `architect-agent` | feasibility, domain-design, units-generation, contract-design, functional-design, nfr-requirements, nfr-design |
+| Architecture Review | review/critique an architecture, design or code plan | `architecture-reviewer-agent` | reviewer of stages with `reviewer: architecture-reviewer-agent` |
+| Cloud Platform | AWS, infrastructure design, environments | `aws-platform-agent` | infrastructure-design, environment-provisioning |
+| Development | implement, code, refactor, fix, reverse engineering | `developer-agent` | reverse-engineering, code-generation |
+| Testing | tests, test strategy, build and test, performance | `quality-agent` | build-and-test, performance-validation |
+| Security | threat model, vulnerabilities, secure design, DevSecOps | `devsecops-agent` | support on practices-discovery, nfr-requirements, infrastructure-design, build-and-test, environment-provisioning |
+| Deployment | CI/CD, pipeline, release, deploy, rollout | `pipeline-deploy-agent` | practices-discovery, ci-pipeline, deployment-pipeline, deployment-execution |
+| Operations | monitoring, observability, incidents, SRE, feedback | `operations-agent` | observability-setup, incident-response, feedback-optimization |
+| Compliance | regulation, privacy, data classification, audit | `compliance-agent` | support on feasibility, nfr-requirements, infrastructure-design, environment-provisioning |
+| Delivery Governance | team, plan, Bolts, sequencing, handoffs | `delivery-agent` | team-formation, delivery-planning, approval-handoff |
+| Workflow composition | "which stages do I need", tailor the workflow | `composer-agent` | scope-definition (plan composition) |
 
 ## 3. Resolution rules
 

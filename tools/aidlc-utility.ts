@@ -1956,20 +1956,20 @@ function pendingDuration(ageMs: number): string {
 // state file are project text, so another persona is "a custom agent" and a
 // stored value that is no persona is not shown.
 const SHIPPED_AGENT_NAMES: Readonly<Record<string, string>> = {
-  "aidlc-architect-agent": "Architect Agent",
-  "aidlc-architecture-reviewer-agent": "Architecture Reviewer",
-  "aidlc-aws-platform-agent": "AWS Platform Agent",
-  "aidlc-compliance-agent": "Compliance Agent",
-  "aidlc-composer-agent": "Composer Agent",
-  "aidlc-delivery-agent": "Delivery Agent",
-  "aidlc-design-agent": "Design Agent",
-  "aidlc-developer-agent": "Developer Agent",
-  "aidlc-devsecops-agent": "DevSecOps Agent",
-  "aidlc-operations-agent": "Operations Agent",
-  "aidlc-pipeline-deploy-agent": "Pipeline & Deploy Agent",
-  "aidlc-product-agent": "Product Agent",
-  "aidlc-product-lead-agent": "Product Lead",
-  "aidlc-quality-agent": "Quality Agent",
+  "architect-agent": "Architect Agent",
+  "architecture-reviewer-agent": "Architecture Reviewer",
+  "aws-platform-agent": "AWS Platform Agent",
+  "compliance-agent": "Compliance Agent",
+  "composer-agent": "Composer Agent",
+  "delivery-agent": "Delivery Agent",
+  "design-agent": "Design Agent",
+  "developer-agent": "Developer Agent",
+  "devsecops-agent": "DevSecOps Agent",
+  "operations-agent": "Operations Agent",
+  "pipeline-deploy-agent": "Pipeline & Deploy Agent",
+  "product-agent": "Product Agent",
+  "product-lead-agent": "Product Lead",
+  "quality-agent": "Quality Agent",
 };
 
 function agentDisplayName(slug: string): string | null {
@@ -3587,7 +3587,7 @@ function hiddenReadRows(
       : [
         "aidlc-common/protocols/stage-protocol.md",
         "aidlc-common/stages/ideation/intent-capture.md",
-        "agents/aidlc-product-agent.md",
+        "agents/product-agent.md",
         "knowledge/aidlc-shared/ai-dlc-principles.md",
         "skills/aidlc/question-rendering.md",
       ].map((path) => `${harness}/${path}`);
@@ -4878,7 +4878,7 @@ export async function collectDoctorReport(
     for (const [file, what] of [
       [".github/hooks/aidlc.json", "hook wiring"],
       [".github/skills/aidlc/SKILL.md", "/aidlc entry point"],
-      [".github/agents/aidlc-developer-agent.md", "persona custom agents"],
+      [".github/agents/developer-agent.md", "persona custom agents"],
       ["AGENTS.md", "onboarding + method imports"],
     ] as const) {
       results.push({
@@ -8934,7 +8934,7 @@ function handleIntentCreateStateBuild(
     : "IDEATION";
   const firstPostInitAgent = firstPostInitEntry
     ? firstPostInitEntry.lead_agent
-    : "aidlc-product-agent";
+    : "product-agent";
 
   // Walk the stage lines just built, so the next stage follows this plan's
   // suffixes (a composed plan, or greenfield's reverse-engineering skip).

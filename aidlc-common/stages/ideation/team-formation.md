@@ -3,7 +3,7 @@ slug: team-formation
 phase: ideation
 execution: CONDITIONAL
 condition: Execute when team composition, capacity, or mob planning is relevant. Skip for solo developer or small team projects.
-lead_agent: aidlc-delivery-agent
+lead_agent: delivery-agent
 support_agents: []
 mode: inline
 summary_confirmation: required

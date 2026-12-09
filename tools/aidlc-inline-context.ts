@@ -113,11 +113,11 @@ const MINIMAL_INLINE_KNOWLEDGE: Readonly<
       "rules-reading.md",
       "verification.md",
     ]),
-    "aidlc-product-agent": new Set([
+    "product-agent": new Set([
       "requirements-elicitation.md",
       "requirements-guide.md",
     ]),
-    "aidlc-architect-agent": new Set(["architecture-guide.md"]),
+    "architect-agent": new Set(["architecture-guide.md"]),
   },
   "requirements-analysis": {
     "aidlc-shared": new Set([
@@ -126,7 +126,7 @@ const MINIMAL_INLINE_KNOWLEDGE: Readonly<
       "rules-reading.md",
       "verification.md",
     ]),
-    "aidlc-product-agent": new Set([
+    "product-agent": new Set([
       "requirements-elicitation.md",
       "requirements-guide.md",
     ]),
@@ -143,7 +143,7 @@ const SHIPPED_INLINE_KNOWLEDGE: Readonly<
     "rules-reading.md",
     "verification.md",
   ]),
-  "aidlc-product-agent": new Set([
+  "product-agent": new Set([
     "corner-checklist.md",
     "functional-design-guide.md",
     "market-research-methods.md",
@@ -153,7 +153,7 @@ const SHIPPED_INLINE_KNOWLEDGE: Readonly<
     "requirements-guide.md",
     "user-story-patterns.md",
   ]),
-  "aidlc-architect-agent": new Set([
+  "architect-agent": new Set([
     "adr-template.md",
     "architecture-guide.md",
     "architecture-patterns.md",

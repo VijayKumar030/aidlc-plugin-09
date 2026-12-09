@@ -93,7 +93,7 @@ const HOOK_NAME = "reviewer-scope";
 
 /** The conductor-written dispatch record (stage-protocol-reviewer.md §12a step 1). */
 export interface ReviewerDispatch {
-  /** Agent name of the dispatched reviewer, e.g. aidlc-architecture-reviewer-agent. */
+  /** Agent name of the dispatched reviewer, e.g. architecture-reviewer-agent. */
   reviewer: string;
   /** Stage slug the review belongs to, e.g. nfr-requirements. */
   stage: string;

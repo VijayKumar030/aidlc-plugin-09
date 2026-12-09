@@ -4,14 +4,14 @@ name: NFR Requirements
 phase: construction
 execution: CONDITIONAL
 condition: Performance, security, scalability, reliability, or observability requirements needed, or tech stack selection needed. Skip if no NFR requirements and tech stack already determined.
-lead_agent: aidlc-architect-agent
+lead_agent: architect-agent
 support_agents:
-  - aidlc-devsecops-agent
-  - aidlc-compliance-agent
-  - aidlc-quality-agent
+  - devsecops-agent
+  - compliance-agent
+  - quality-agent
 mode: inline
 summary_confirmation: required
-reviewer: aidlc-architecture-reviewer-agent
+reviewer: architecture-reviewer-agent
 review_artifact: security-requirements
 reviewer_max_iterations: 2
 for_each: unit-of-work

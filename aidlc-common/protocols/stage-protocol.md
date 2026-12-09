@@ -895,7 +895,7 @@ Read it in the order listed.
    which alone performs lifecycle and routing actions.
 
 ### 11 Agents (v2):
-aidlc-product-agent, aidlc-design-agent, aidlc-delivery-agent, aidlc-architect-agent, aidlc-aws-platform-agent, aidlc-compliance-agent, aidlc-devsecops-agent, aidlc-developer-agent, aidlc-quality-agent, aidlc-pipeline-deploy-agent, aidlc-operations-agent
+product-agent, design-agent, delivery-agent, architect-agent, aws-platform-agent, compliance-agent, devsecops-agent, developer-agent, quality-agent, pipeline-deploy-agent, operations-agent
 
 ---
 

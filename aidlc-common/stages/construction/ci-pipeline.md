@@ -4,7 +4,7 @@ name: CI Pipeline
 phase: construction
 execution: CONDITIONAL
 condition: Execute when CI pipeline needs creation or significant modification. Skip if CI already exists and is adequate.
-lead_agent: aidlc-pipeline-deploy-agent
+lead_agent: pipeline-deploy-agent
 support_agents: []
 mode: inline
 summary_confirmation: required
