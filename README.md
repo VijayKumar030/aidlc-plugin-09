@@ -15,7 +15,7 @@ aidlc-plugin/
 ├── .devin-plugin/plugin.json   # manifest (v2.11.5)
 ├── AGENTS.md                   # always-on workflow rules
 ├── hooks.json                  # Devin lifecycle hooks -> AI-DLC engine hooks
-├── .mcp.json                   # AI-DLC MCP integrations (context7, AWS MCPs)
+
 ├── rules/                      # aidlc-routing.md + aidlc.md — DEVIN LAYER
 ├── skills/                     # DEVIN LAYER: conductor + per-agent commands
 │   ├── aidlc/                  #   conductor skill (the router)
@@ -112,12 +112,6 @@ Claude Code shape the engine hooks expect, then calls
 `tools/aidlc.ts engine hook <name>`. Hooks no-op when `bun` or an AI-DLC
 project install is absent (Devin plugin hooks fail open).
 
-## MCP
-
-`.mcp.json` carries the AI-DLC optional integrations from the upstream Claude
-harness: `context7` (needs `CONTEXT7_API_KEY`) and the AWS MCP servers via
-`uvx`. Remove entries you do not use.
-
 ## Verification
 
 - Upstream directories diffed against `core/` @ v2.11.5: identical (only
@@ -126,7 +120,7 @@ harness: `context7` (needs `CONTEXT7_API_KEY`) and the AWS MCP servers via
   registration layer).
 - `agents/` holds all 14 agent files; every agent has a same-named
   slash-command skill; `/aidlc-plugin` walks all 33 stages in INDEX order.
-- `hooks.json`, `.mcp.json`, `.devin-plugin/plugin.json` parse as valid JSON.
+- `hooks.json`, `.devin-plugin/plugin.json` parse as valid JSON.
 
 ## Updating from AI-DLC
 

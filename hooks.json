@@ -21,7 +21,7 @@
       ]
     },
     {
-      "matcher": "^(read|write|edit|apply_patch|notebook_read|notebook_edit|exec|grep|code_search|find_file_by_name|run_subagent|todo_write|ask_user_question|mcp_call_tool)$",
+      "matcher": "^(read|write|edit|apply_patch|notebook_read|notebook_edit|exec|grep|code_search|find_file_by_name|run_subagent|todo_write|ask_user_question)$",
       "hooks": [
         {
           "type": "command",
