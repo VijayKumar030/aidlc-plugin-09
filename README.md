@@ -116,11 +116,14 @@ project install is absent (Devin plugin hooks fail open).
 
 - Upstream directories diffed against `core/` @ v2.11.5: identical (only
   plugin additions are `gates/README.md`, `SOURCE`, generated
-  `aidlc-common/stages/INDEX.md`, `LICENSE`, and the `skills/`/`rules/`
-  registration layer).
+  `aidlc-common/stages/INDEX.md`, `LICENSE`, the `skills/`/`rules/`
+  registration layer, and compiled `tools/data/stage-graph.json` and
+  `tools/data/scope-grid.json`).
 - `agents/` holds all 14 agent files; every agent has a same-named
   slash-command skill; `/aidlc-plugin` walks all 33 stages in INDEX order.
 - `hooks.json`, `.devin-plugin/plugin.json` parse as valid JSON.
+- `tools/data/stage-graph.json` and `tools/data/scope-grid.json` exist and
+  are valid JSON (required by hooks and sensors).
 
 ## Updating from AI-DLC
 

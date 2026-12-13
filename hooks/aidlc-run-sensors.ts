@@ -86,8 +86,7 @@ if (process.stdin.isTTY) return 0;
 
 // Step 3 — Stdin parse. Malformed JSON exits 0 silently.
 // We use the central ClaudeCodeHookInput type guard from aidlc-lib.ts;
-// the hook registration (Claude's settings.json) pins this hook to Write|Edit,
-// so we don't consult tool_name and only need tool_input.file_path.
+// only run for Write or Edit tools.
 let parsed: ClaudeCodeHookInput;
 try {
   const raw: unknown = JSON.parse(input);
@@ -96,6 +95,10 @@ try {
 } catch {
   return 0;
 }
+
+// Only run for Write or Edit tools
+const toolName = parsed.tool_name ?? "";
+if (!["Write", "Edit"].includes(toolName)) return 0;
 
 // Step 4 — Extract path. Harnesses may provide either an absolute path or a
 // project-relative path, so normalize it before path guards and glob matching.

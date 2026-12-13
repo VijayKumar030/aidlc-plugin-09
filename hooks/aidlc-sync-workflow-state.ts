@@ -84,13 +84,17 @@ try {
   return 0;
 }
 
+// Only run for TaskUpdate (todo_write) or IDE audit sync
+const toolName = parsed.tool_name ?? "";
+const source = parsed.tool_input?.source ?? "";
+if (toolName !== "TaskUpdate" && source !== "ide-audit-sync") return 0;
+
 // State file must exist (won't exist before handleInit runs)
 const stateFile = stateFilePath(projectDir);
 if (!existsSync(stateFile)) return 0;
 
 // Resolve the target slug by activation path.
 let slug = "";
-const source = parsed.tool_input?.source ?? "";
 if (source === "ide-audit-sync") {
   // Kiro IDE path: derive the current stage from the audit tail (payload-free).
   // This is a FORWARD-ONLY mirror: it may only nudge Current Stage toward the

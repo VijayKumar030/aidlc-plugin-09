@@ -7,22 +7,12 @@
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" fold-usage",
           "timeout": 1800
-        }
-      ]
-    },
-    {
-      "matcher": "run_subagent",
-      "hooks": [
+        },
         {
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" deliver-stage-rules",
           "timeout": 1800
-        }
-      ]
-    },
-    {
-      "matcher": "^(read|write|edit|apply_patch|notebook_read|notebook_edit|exec|grep|code_search|find_file_by_name|run_subagent|todo_write|ask_user_question)$",
-      "hooks": [
+        },
         {
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" guard-tool-call",
@@ -69,7 +59,7 @@
   ],
   "PostToolUse": [
     {
-      "matcher": "^(write|edit|notebook_edit|apply_patch)$",
+      "matcher": ".*",
       "hooks": [
         {
           "type": "command",
@@ -80,52 +70,27 @@
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" run-sensors",
           "timeout": 3600
-        }
-      ]
-    },
-    {
-      "matcher": "^todo_write$",
-      "hooks": [
+        },
         {
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" sync-workflow-state",
           "timeout": 1800
-        }
-      ]
-    },
-    {
-      "matcher": "^ask_user_question$",
-      "hooks": [
+        },
         {
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" record-human-turn",
           "timeout": 1800
-        }
-      ]
-    },
-    {
-      "matcher": "^exec$",
-      "hooks": [
+        },
         {
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" rebuild-stage-graph",
           "timeout": 1800
-        }
-      ]
-    },
-    {
-      "matcher": "^run_subagent$",
-      "hooks": [
+        },
         {
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" deliver-stage-rules",
           "timeout": 1800
-        }
-      ]
-    },
-    {
-      "matcher": ".*",
-      "hooks": [
+        },
         {
           "type": "command",
           "command": "bash \"$DEVIN_PLUGIN_ROOT/scripts/aidlc-hook.sh\" fold-usage",

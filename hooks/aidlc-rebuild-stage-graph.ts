@@ -204,6 +204,11 @@ try {
 } catch {
   return 0;
 }
+
+// Only run for Bash (exec) tool
+const toolName = parsed.tool_name ?? "";
+if (toolName !== "Bash") return 0;
+
 const command: string = parsed.tool_input?.command ?? "";
 
 // 2b. Engine error relay - independent of runtime-graph compilation and of any

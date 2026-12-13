@@ -32,6 +32,18 @@ cp "$ROOT/scripts/gates-README.md" "$ROOT/gates/README.md"
 
 python3 "$ROOT/scripts/build-index.py" "$ROOT"
 
+# Compile the stage graph to generate stage-graph.json and scope-grid.json
+# These files are required by the hooks and sensors system
+echo "Compiling stage graph..."
+cd "$ROOT"
+mkdir -p .claude
+cp -r tools aidlc-common agents scopes .claude/
+bun .claude/tools/aidlc-graph.ts compile
+cp .claude/tools/data/stage-graph.json tools/data/
+cp .claude/tools/data/scope-grid.json tools/data/
+rm -rf .claude
+cd - > /dev/null
+
 {
   echo "source: $(git -C "$SRC" remote get-url origin 2>/dev/null | sed -E "s#https://[^/]*/proxy/#https://#; s#//[^@/]*@#//#" || echo "$SRC")"
   if git -C "$SRC" describe --tags --exact-match >/dev/null 2>&1; then
